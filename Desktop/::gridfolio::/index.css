@@ -1,0 +1,12 @@
+.container {
+  background-color: rgb(245, 255, 222);
+  border: 1px solid black
+
+}
+
+padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+  background-color: rgba(113, 44, 249, 0.15);
+  border: 1px solid rgba(113, 44, 249, 0.3);
+  color: #fff;
+  text-align: center;
