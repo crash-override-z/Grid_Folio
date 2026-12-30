@@ -1,35 +1,63 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Short summary of the page." />
-    <title>Grid Folio</title>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" />
-    <link rel="stylesheet" href="index.css" />
-  </head>
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Short summary of the page." />
+  <title>Grid Folio</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="index.css" />
+</head>
 
 
 
-  <body>
-    <header>
-      <nav aria-label="Primary"></nav>
-    </header>
-
-    <main id="main">
-      <h1>Heading</h1>
-
-      <div class="container">
-        <div class="row">
-          <div class="col">One</div>
-          <div class="col">Two</div>
-          <div class="col">Three</div>
-        </div>
+<body>
+  <header>
+    <!--NAV BAR-->
+    <nav aria-label="Primary">
+      <div class="page-container">
+        <ul class="nav nav-pills">
+          <!--Nav items-->
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Active</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Link</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Link</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+          </li>
+        </ul>
       </div>
-    </main>
+    </nav>
+  </header>
 
-    <footer></footer>
+  <main id="main">
+    <div class="page-container">
+      <h1>Heading</h1>
+      <!--Card-->
+      <div class="card" style="max-width: 320px;">
+  <div class="card-body">
+    <h4 class="card-title">Example card title</h4>
+    <p class="card-subtitle fg-3">With a card subtitle</p>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <a href="#">Card link</a>
+  </div>
+</div>
 
-    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
-  </body>
+
+
+  </main>
+
+  <footer></footer>
+
+  <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
+    crossorigin="anonymous"></script>
+</body>
+
 </html>
