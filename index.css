@@ -1,4 +1,4 @@
 .page-container {
-  max-width: min(80%, 72rem);
+  max-width: 80%;
   margin-inline: auto;
 }
